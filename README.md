@@ -13,6 +13,9 @@
 [![React](https://img.shields.io/badge/React-18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
 [![Rust](https://img.shields.io/badge/Rust-2021-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org)
 
+[![Download for Windows](https://img.shields.io/badge/⬇%20Download-Windows%20Installer-38bdf8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v1.0.0-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
+
 [العربية](#-العربية) · [English](#-english)
 
 ### 🧰 لغات وتقنيات المشروع · Languages & Tech Stack
@@ -39,6 +42,21 @@
 | <img src="docs/screenshots/settings.png" width="380" alt="Settings window with glassmorphism UI" /> | <img src="docs/screenshots/overlay.png" width="480" alt="Glassmorphism break overlay" /> |
 
 </div>
+
+---
+
+## ⬇️ التحميل · Download
+
+<div align="center">
+
+[![Download for Windows](https://img.shields.io/badge/⬇%20تحميل%20النسخة-Download%20for%20Windows-38bdf8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
+[![All Releases](https://img.shields.io/badge/كل%20الإصدارات-All%20Releases-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases)
+
+</div>
+
+- 🪟 **Windows:** [Eye Care Overlay 1.0.0 — Installer (.exe)](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye%20Care%20Overlay_1.0.0_x64-setup.exe) — مثبت NSIS مخصص يدعم العربية والفرنسية والإنجليزية.
+- 🐧 **Linux** و 🍎 **macOS:** حمّل الملفات المناسبة من [صفحة الإصدارات](https://github.com/GetWibix/eye-care-overlay/releases/latest).
+- 📦 **إصدارات جديدة:** يتم بناؤها تلقائياً عبر GitHub Actions عند دفع وسم إصدار جديد (`v*`).
 
 ---
 

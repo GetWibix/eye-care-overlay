@@ -7,6 +7,7 @@ import { Eye, Pause, Play, Save, ShieldCheck, CheckCircle2 } from "lucide-react"
 import { AppSettings, Language, TimerSnapshot } from "../types";
 import { formatCountdown, getText } from "../i18n";
 import { version } from "../../package.json";
+import { UpdateCard } from "./UpdateCard";
 
 const DEFAULT_SETTINGS: AppSettings = {
   work_interval_minutes: 20,
@@ -324,6 +325,7 @@ export const SettingsView: React.FC = () => {
           />
         </section>
 
+        <UpdateCard language={settings.language} />
         {/* Footer actions */}
         <footer className="space-y-4 pt-1">
           <div className="glass-panel flex flex-wrap items-center justify-between gap-3 rounded-2xl px-5 py-4">

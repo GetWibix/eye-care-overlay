@@ -5,6 +5,7 @@
 **تطبيق سطح مكتب خفيف يحمي عينيك — بواجهة زجاجية عصرية (Glassmorphism)**
 *Lightweight desktop eye-care app with a modern glassmorphism UI*
 
+[![Build](https://github.com/GetWibix/eye-care-overlay/actions/workflows/build.yml/badge.svg)](https://github.com/GetWibix/eye-care-overlay/actions/workflows/build.yml)
 [![Version](https://img.shields.io/badge/version-1.0.0-38bdf8?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-f59e0b?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-6366f1?style=for-the-badge&logo=tauri&logoColor=white)
@@ -83,6 +84,16 @@ npm run tauri build
 ```
 سيتم إنتاج ملف التثبيت (`.msi` / `.exe` على Windows) داخل: `src-tauri/target/release/bundle/`.
 
+### 🤖 البناء التلقائي عبر GitHub Actions
+يحتوي المستودع على سير العمل `.github/workflows/build.yml` لبناء المثبتات لجميع المنصات (Windows / Linux / macOS):
+- **يدوياً:** من تبويب **Actions** → **Build Desktop App** → **Run workflow**، ثم حمّل الملفات من قسم **Artifacts**.
+- **عند الإصدار:** ادفع وسم إصدار (مثال `git tag v1.0.1 && git push origin v1.0.1`) ليتم بناء المثبتات وإنشاء **Draft Release** تلقائياً.
+- **عبر GitHub CLI:**
+```bash
+gh workflow run build.yml
+gh run watch
+```
+
 ### 🗂️ هيكل المشروع
 - `src-tauri/src/timer.rs` — محرك المؤقتات الخلفي.
 - `src-tauri/src/overlay.rs` — إنشاء وتدمير نوافذ الـ Overlay لجميع الشاشات المتصلة.
@@ -148,6 +159,16 @@ npm run tauri dev -- --config '{"build":{"devUrl":"http://localhost:22223","befo
 npm run tauri build
 ```
 Installers (`.msi` / `.exe` on Windows) are generated under `src-tauri/target/release/bundle/`.
+
+### 🤖 Automated Build via GitHub Actions
+The repository includes `.github/workflows/build.yml` to build installers for all platforms (Windows / Linux / macOS):
+- **Manually:** go to the **Actions** tab → **Build Desktop App** → **Run workflow**, then download the files from **Artifacts**.
+- **On release:** push a version tag (e.g. `git tag v1.0.1 && git push origin v1.0.1`) to build installers and automatically create a **Draft Release**.
+- **Via GitHub CLI:**
+```bash
+gh workflow run build.yml
+gh run watch
+```
 
 ### 🗂️ Project Structure
 - `src-tauri/src/timer.rs` — background timer engine.

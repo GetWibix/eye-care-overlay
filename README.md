@@ -54,9 +54,10 @@
 
 </div>
 
-- 🪟 **Windows:** [Eye Care Overlay 1.0.0 — Installer (.exe)](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye%20Care%20Overlay_1.0.0_x64-setup.exe) — مثبت NSIS مخصص يدعم العربية والفرنسية والإنجليزية.
-- 🐧 **Linux** و 🍎 **macOS:** حمّل الملفات المناسبة من [صفحة الإصدارات](https://github.com/GetWibix/eye-care-overlay/releases/latest).
-- 📦 **إصدارات جديدة:** يتم بناؤها تلقائياً عبر GitHub Actions عند دفع وسم إصدار جديد (`v*`).
+- 🪟 **Windows:** [Eye.Care.Overlay_1.0.0_x64-setup.exe](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_x64-setup.exe) — مثبت NSIS مخصص يدعم العربية والفرنسية والإنجليزية.
+- 🐧 **Linux:** [.deb](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_amd64.deb) · [.AppImage](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_amd64.AppImage) · [.rpm](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay-1.0.0-1.x86_64.rpm)
+- 🍎 **macOS:** [Eye.Care.Overlay_1.0.0_universal.dmg](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_universal.dmg)
+- 📦 **إصدارات جديدة:** يتم بناؤها تلقائياً عبر GitHub Actions عند دفع وسم إصدار جديد (`v*`) وتُنشر في [صفحة الإصدارات](https://github.com/GetWibix/eye-care-overlay/releases).
 
 ---
 

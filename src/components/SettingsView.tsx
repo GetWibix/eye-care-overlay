@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { enable, disable, isEnabled } from "@tauri-apps/plugin-autostart";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import { Eye, Pause, Play, Save, ShieldCheck, CheckCircle2 } from "lucide-react";
 import { AppSettings, Language, TimerSnapshot } from "../types";
 import { formatCountdown, getText } from "../i18n";
@@ -140,6 +141,15 @@ export const SettingsView: React.FC = () => {
   const handleBreakNow = () => invoke("trigger_break_now");
   const handleTogglePause = () =>
     timer.is_paused ? invoke("resume_timer") : invoke("pause_one_hour");
+
+  const handleOpenDeveloper = async () => {
+    try {
+      await openUrl("https://waxbix.com");
+    } catch {
+      // Browser preview fallback
+      window.open("https://waxbix.com", "_blank", "noopener,noreferrer");
+    }
+  };
 
   return (
     <div className="glass-scroll relative h-screen overflow-y-auto text-zinc-100">
@@ -344,14 +354,27 @@ export const SettingsView: React.FC = () => {
             </span>
             <span>
               {settings.language === "ar" ? "المطور" : "Developed by"}{" "}
-              <a
-                href="https://waxbix.com"
-                target="_blank"
-                rel="noreferrer noopener"
-                className="font-semibold tracking-wide text-zinc-300 transition-colors hover:text-sky-300"
+              <button
+                type="button"
+                onClick={handleOpenDeveloper}
+                title="https://waxbix.com"
+                className="inline-flex items-center gap-1 font-semibold tracking-wide text-zinc-300 underline decoration-white/20 underline-offset-4 transition-colors hover:text-sky-300 hover:decoration-sky-300/60"
               >
                 WAXBIX.COM
-              </a>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-3 w-3"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
             </span>
           </div>
         </footer>

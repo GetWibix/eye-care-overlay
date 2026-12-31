@@ -357,7 +357,6 @@ export const SettingsView: React.FC = () => {
               <button
                 type="button"
                 onClick={handleOpenDeveloper}
-                title="https://waxbix.com"
                 className="inline-flex items-center gap-1 font-semibold tracking-wide text-zinc-300 underline decoration-white/20 underline-offset-4 transition-colors hover:text-sky-300 hover:decoration-sky-300/60"
               >
                 WAXBIX.COM

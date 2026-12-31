@@ -6,7 +6,7 @@
 *Lightweight desktop eye-care app with a modern glassmorphism UI*
 
 [![Build](https://github.com/GetWibix/eye-care-overlay/actions/workflows/build.yml/badge.svg)](https://github.com/GetWibix/eye-care-overlay/actions/workflows/build.yml)
-[![Version](https://img.shields.io/badge/version-1.0.0-38bdf8?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases)
+[![Version](https://img.shields.io/badge/version-1.0.1-38bdf8?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-f59e0b?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-6366f1?style=for-the-badge&logo=tauri&logoColor=white)
 [![Tauri](https://img.shields.io/badge/Tauri-v2-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app)
@@ -14,20 +14,20 @@
 [![Rust](https://img.shields.io/badge/Rust-2021-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org)
 
 [![Download for Windows](https://img.shields.io/badge/⬇%20Download-Windows%20Installer-38bdf8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
-[![Latest Release](https://img.shields.io/badge/Latest%20Release-v1.0.0-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v1.0.1-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GetWibix/eye-care-overlay/releases/latest)
 
 [العربية](#-العربية) · [English](#-english)
 
 ### 🧰 لغات وتقنيات المشروع · Languages & Tech Stack
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" title="TypeScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="46" height="46" alt="Rust" title="Rust" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="46" height="46" alt="React" title="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tauri/tauri-original.svg" width="46" height="46" alt="Tauri" title="Tauri v2" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="46" height="46" alt="Tailwind CSS" title="Tailwind CSS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="46" height="46" alt="Vite" title="Vite" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" alt="HTML5" title="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="46" height="46" alt="CSS3" title="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="46" height="46" alt="Rust" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="46" height="46" alt="React" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tauri/tauri-original.svg" width="46" height="46" alt="Tauri" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="46" height="46" alt="Tailwind CSS" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="46" height="46" alt="Vite" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" alt="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="46" height="46" alt="CSS3" />
 
 </div>
 
@@ -54,9 +54,9 @@
 
 </div>
 
-- 🪟 **Windows:** [Eye.Care.Overlay_1.0.0_x64-setup.exe](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_x64-setup.exe) — مثبت NSIS مخصص يدعم العربية والفرنسية والإنجليزية.
-- 🐧 **Linux:** [.deb](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_amd64.deb) · [.AppImage](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_amd64.AppImage) · [.rpm](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay-1.0.0-1.x86_64.rpm)
-- 🍎 **macOS:** [Eye.Care.Overlay_1.0.0_universal.dmg](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.0/Eye.Care.Overlay_1.0.0_universal.dmg)
+- 🪟 **Windows:** [Eye.Care.Overlay_1.0.1_x64-setup.exe](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.1/Eye.Care.Overlay_1.0.1_x64-setup.exe) — مثبت NSIS مخصص يدعم العربية والفرنسية والإنجليزية.
+- 🐧 **Linux:** [.deb](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.1/Eye.Care.Overlay_1.0.1_amd64.deb) · [.AppImage](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.1/Eye.Care.Overlay_1.0.1_amd64.AppImage) · [.rpm](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.1/Eye.Care.Overlay-1.0.1-1.x86_64.rpm)
+- 🍎 **macOS:** [Eye.Care.Overlay_1.0.1_universal.dmg](https://github.com/GetWibix/eye-care-overlay/releases/download/v1.0.1/Eye.Care.Overlay_1.0.1_universal.dmg)
 - 📦 **إصدارات جديدة:** يتم بناؤها تلقائياً عبر GitHub Actions عند دفع وسم إصدار جديد (`v*`) وتُنشر في [صفحة الإصدارات](https://github.com/GetWibix/eye-care-overlay/releases).
 
 ---
@@ -220,6 +220,6 @@ Licensed under the **PolyForm Noncommercial License 1.0.0** — see the full tex
 Made with ❤️ by **[WAXBIX.COM](https://waxbix.com)**
 
 [![Website](https://img.shields.io/badge/WAXBIX.COM-000000?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://waxbix.com)
-![Version](https://img.shields.io/badge/v1.0.0-38bdf8?style=for-the-badge)
+![Version](https://img.shields.io/badge/v1.0.1-38bdf8?style=for-the-badge)
 
 </div>

@@ -2,6 +2,7 @@
 name = "eye-care-overlay"
 version = "1.0.0"
 description = "Lightweight multi-monitor Eye Care Overlay desktop app built with Tauri v2."
+license-file = "../LICENSE"
 edition = "2021"
 
 [lib]

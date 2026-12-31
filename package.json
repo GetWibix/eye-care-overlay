@@ -1,6 +1,7 @@
 {
   "name": "eye-care-overlay",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "version": "1.0.0",
   "description": "Lightweight Tauri v2 desktop eye care overlay app with multi-monitor blur, smart pause, and RTL Arabic support.",
   "type": "module",

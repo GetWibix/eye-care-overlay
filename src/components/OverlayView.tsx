@@ -84,71 +84,80 @@ export const OverlayView: React.FC = () => {
   return (
     <div className="overlay-backdrop w-screen h-screen flex items-center justify-center p-6 select-none">
       {showCard && (
-        <div className="w-full max-w-md rounded-3xl bg-zinc-950/90 border border-zinc-800/80 shadow-2xl p-8 flex flex-col items-center text-center gap-5">
-          <span className="px-3.5 py-1 rounded-full text-xs font-medium bg-sky-500/15 text-sky-300 border border-sky-400/20">
-            {breakType === "long" ? t.longBreakBadge : t.shortBreakBadge}
-          </span>
+        <div className="relative w-full max-w-md overflow-hidden rounded-[2rem] border border-white/15 bg-white/[0.07] p-8 shadow-[0_24px_80px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.18)] backdrop-blur-2xl backdrop-saturate-150">
+          {/* Glass glow accents */}
+          <div className="pointer-events-none absolute -top-24 left-1/2 h-52 w-80 -translate-x-1/2 rounded-full bg-sky-400/25 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 -right-16 h-52 w-52 rounded-full bg-indigo-500/25 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-28 -left-16 h-48 w-48 rounded-full bg-cyan-400/15 blur-3xl" />
+          <div className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent" />
 
-          <ExerciseIcon exerciseId={exerciseId} />
+          <div className="relative flex flex-col items-center gap-5 text-center">
+            <span className="rounded-full border border-sky-300/25 bg-sky-400/10 px-3.5 py-1 text-xs font-medium text-sky-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.18)] backdrop-blur-xl">
+              {breakType === "long" ? t.longBreakBadge : t.shortBreakBadge}
+            </span>
 
-          <div className="space-y-2">
-            <h1 className="text-2xl font-bold text-zinc-50 tracking-tight">
-              {exercise ? (lang === "ar" ? exercise.title : exercise.title_en) : t.appName}
-            </h1>
-            <p className="text-sm leading-relaxed text-zinc-300 max-w-sm">
-              {exercise ? (lang === "ar" ? exercise.instruction : exercise.instruction_en) : ""}
-            </p>
-          </div>
+            <ExerciseIcon exerciseId={exerciseId} />
 
-          <div className="relative w-36 h-36 flex items-center justify-center my-1">
-            <svg className="w-full h-full -rotate-90" viewBox="0 0 128 128">
-              <circle
-                cx="64"
-                cy="64"
-                r={radius}
-                fill="none"
-                stroke="#27272a"
-                strokeWidth="7"
-              />
-              <circle
-                cx="64"
-                cy="64"
-                r={radius}
-                fill="none"
-                stroke="#38bdf8"
-                strokeWidth="7"
-                strokeLinecap="round"
-                strokeDasharray={circumference}
-                strokeDashoffset={dashOffset}
-                className="transition-all duration-700 ease-linear"
-              />
-            </svg>
-            <div className="absolute inset-0 flex flex-col items-center justify-center">
-              <span className="text-3xl font-semibold tabular-nums text-zinc-50">
-                {formatCountdown(remaining)}
-              </span>
+            <div className="space-y-2">
+              <h1 className="text-2xl font-bold tracking-tight text-white drop-shadow-sm">
+                {exercise ? (lang === "ar" ? exercise.title : exercise.title_en) : t.appName}
+              </h1>
+              <p className="mx-auto max-w-sm text-sm leading-relaxed text-zinc-200/90">
+                {exercise ? (lang === "ar" ? exercise.instruction : exercise.instruction_en) : ""}
+              </p>
             </div>
-          </div>
 
-          <div className="flex items-center justify-center gap-3 w-full pt-1">
-            {settings?.allow_snooze !== false && (
-              <button
-                onClick={handleSnooze}
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700/70 text-zinc-200 text-sm font-medium transition-colors"
-              >
-                <Clock className="w-4 h-4 text-zinc-400" />
-                <span>{t.snoozeBtn}</span>
-              </button>
-            )}
-            {!settings?.strict_mode && (
-              <button
-                onClick={handleSkip}
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-900/60 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 text-sm font-medium transition-colors"
-              >
-                <SkipForward className="w-4 h-4 text-zinc-400" />
-                <span>{t.skipBtn}</span>
-              </button>
-            )}
+            <div className="relative my-1 flex h-36 w-36 items-center justify-center rounded-full bg-white/[0.04] shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl">
+              <svg className="h-full w-full -rotate-90" viewBox="0 0 128 128">
+                <circle
+                  cx="64"
+                  cy="64"
+                  r={radius}
+                  fill="none"
+                  stroke="rgba(255,255,255,0.12)"
+                  strokeWidth="7"
+                />
+                <circle
+                  cx="64"
+                  cy="64"
+                  r={radius}
+                  fill="none"
+                  stroke="#38bdf8"
+                  strokeWidth="7"
+                  strokeLinecap="round"
+                  strokeDasharray={circumference}
+                  strokeDashoffset={dashOffset}
+                  className="transition-all duration-700 ease-linear"
+                  style={{ filter: "drop-shadow(0 0 6px rgba(56,189,248,0.65))" }}
+                />
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center">
+                <span className="text-3xl font-semibold tabular-nums text-white drop-shadow-sm">
+                  {formatCountdown(remaining)}
+                </span>
+              </div>
+            </div>
+
+            <div className="flex w-full items-center justify-center gap-3 pt-1">
+              {settings?.allow_snooze !== false && (
+                <button
+                  onClick={handleSnooze}
+                  className="glass-button inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-zinc-100"
+                >
+                  <Clock className="h-4 w-4 text-zinc-300" />
+                  <span>{t.snoozeBtn}</span>
+                </button>
+              )}
+              {!settings?.strict_mode && (
+                <button
+                  onClick={handleSkip}
+                  className="glass-button inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-zinc-200"
+                >
+                  <SkipForward className="h-4 w-4 text-zinc-300" />
+                  <span>{t.skipBtn}</span>
+                </button>
+              )}
+            </div>
           </div>
         </div>
       )}

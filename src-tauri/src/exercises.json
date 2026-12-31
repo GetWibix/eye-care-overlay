@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ex-20-20-20",
+    "type": "short",
+    "title": "قاعدة 20-20-20",
+    "instruction": "انظر إلى نقطة تبعد 6 أمتار عنك لإرخاء عضلات التركيز.",
+    "title_en": "20-20-20 Rule",
+    "instruction_en": "Look at a point about 6 meters (20 feet) away to relax your focusing muscles.",
+    "duration_seconds": 20
+  },
+  {
+    "id": "ex-conscious-blink",
+    "type": "short",
+    "title": "الرمش الواعي",
+    "instruction": "أغمض عينيك ببطء لثانيتين ثم افتحهما. كرر ذلك لترطيب العين.",
+    "title_en": "Conscious Blinking",
+    "instruction_en": "Close your eyes slowly for two seconds, then open them. Repeat to hydrate your eyes.",
+    "duration_seconds": 20
+  },
+  {
+    "id": "ex-palming",
+    "type": "long",
+    "title": "التدفئة بالراحة",
+    "instruction": "افرك كفيك حتى تدفآ، ثم ضعهما برفق فوق عينيك المغلقتين دون ضغط.",
+    "title_en": "Palming Warmth",
+    "instruction_en": "Rub your palms together until warm, then cup them gently over your closed eyes without pressure.",
+    "duration_seconds": 120
+  },
+  {
+    "id": "ex-figure-eight",
+    "type": "long",
+    "title": "تتبع الرقم 8",
+    "instruction": "تخيل رقماً 8 عملاقاً أمامك وتتبعه بعينيك ببطء دون تحريك رأسك.",
+    "title_en": "Figure-8 Trace",
+    "instruction_en": "Imagine a giant figure 8 in front of you and trace it slowly with your eyes without moving your head.",
+    "duration_seconds": 120
+  },
+  {
+    "id": "ex-near-far",
+    "type": "long",
+    "title": "التركيز القريب والبعيد",
+    "instruction": "ركز على إبهامك عن قرب 5 ثوانٍ، ثم على أبعد نقطة في الغرفة 5 ثوانٍ.",
+    "title_en": "Near & Far Focus",
+    "instruction_en": "Focus on your thumb up close for 5 seconds, then on the farthest point in the room for 5 seconds.",
+    "duration_seconds": 120
+  },
+  {
+    "id": "ex-eye-massage",
+    "type": "long",
+    "title": "تدليك محيط العين",
+    "instruction": "حرك أطراف أصابعك بدوائر لطيفة حول الحاجب والصدغين وعظم الوجنة.",
+    "title_en": "Eye Contour Massage",
+    "instruction_en": "Move your fingertips in gentle circles around your brow, temples, and cheekbone.",
+    "duration_seconds": 120
+  }
+]

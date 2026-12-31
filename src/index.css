@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+}
+
+.overlay-backdrop {
+  background: rgba(10, 10, 11, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.88;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes blink-calm {
+  0%, 40%, 100% {
+    transform: scaleY(1);
+  }
+  50%, 60% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes figure-eight-dot {
+  0% { offset-distance: 0%; }
+  100% { offset-distance: 100%; }
+}
+
+.animate-gentle-pulse {
+  animation: gentle-pulse 4.5s ease-in-out infinite;
+}
+
+.animate-blink-calm {
+  animation: blink-calm 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-figure-eight {
+  animation: figure-eight-dot 6s linear infinite;
+}
